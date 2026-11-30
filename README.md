@@ -1,5 +1,5 @@
 [![Try it in Jupyter4NFDI](https://img.shields.io/badge/Run%20in-Jupyter4NFDI-blue?logo=jupyter)](https://hub.nfdi-jupyter.de/v2/gh/apawlik/open-science-jupyter4NFDI/HEAD?system=deNBI-Cloud&flavor=m1)
-[![Runs on Jupyter4NFDI](https://github.com/apawlik/open-science-jupyter4NFDI/actions/workflows/jupyter4nfdi.yml/badge.svg)](https://github.com/apawlik/open-science-jupyter4NFDI/actions/workflows/jupyter4nfdi.yml)
+[![Runs on Jupyter4NFDI](https://github.com/apawlik/open-science-jupyter4NFDI/actions/workflows/deploy.yml/badge.svg)](https://github.com/apawlik/open-science-jupyter4NFDI/actions/workflows/deploy.yml)
 
 # FAIR and Open Science with Jupyter4NFDI
 This is a training course on Open Science. You can intearact with the bits of code included in this material by launching this repository in:
